@@ -1,0 +1,39 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusTransportHelper.MainPage">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <Label
+                Text="Campus Commute Assistant"
+                FontSize="32"
+                HorizontalOptions="Center"
+                FontAttributes="Bold"/>
+
+            <Frame BorderColor="Blue">
+
+                <VerticalStackLayout Padding="10">
+
+                    <Label
+                        Text="Current GPS Location"
+                        FontAttributes="Bold"/>
+
+                    <Label Text="Latitude: 39.12345"/>
+                    <Label Text="Longitude: 116.12345"/>
+                    <Label Text="Location: South Gate of the Library"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Button Text="Find nearby cafeterias" HeightRequest="60"/>
+            <Button Text="Find shared bikes" HeightRequest="60"/>
+            <Button Text="View Campus Map" HeightRequest="60"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
